@@ -2,14 +2,13 @@
 
 ### 🧬 Maths & Computing Student | ✍️ Poet | 🧩 Cruciverbalist
 
-I am a second-year B.Tech student at **IIT Guwahati** with a passion for learning about abstract mathematical tools and bridging them to the practical computational tools. 
+I am a third-year B.Tech student at **IIT Guwahati** with a passion for learning about abstract mathematical tools and bridging them to the practical computational tools. 
 
 ---
 
 ### 🔭 What I’m Working On
 - **Quantitative Finance:** Exploring derivative pricing through my Financial Engineering coursework.
 - **Numerical Optimisation:** Developing a library of solvers for root-finding and numerical integration.
-- **AI & Data Science:** Building neural architectures from scratch to understand the calculus of learning.
 
 ### 🛠️ Technical Toolkit
 - **Languages:** Python (NumPy, Pandas, Matplotlib), C++, SQL.
